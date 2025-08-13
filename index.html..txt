@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ILM L7 Strategic Leadership & Management Diploma</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #004B8D; /* Cranbrook Blue */
+            --secondary-color: #FFC000; /* Accent Yellow */
+            --background-color: #f4f7f9;
+            --text-color: #333;
+            --light-text-color: #fff;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--background-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background: var(--primary-color);
+            color: var(--light-text-color);
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            font-weight: 700;
+        }
+
+        header p {
+            font-size: 1.2em;
+            margin-top: 10px;
+        }
+
+        .hero-section {
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .hero-section h2 {
+            font-size: 2em;
+            color: var(--primary-color);
+        }
+
+        .hero-section p {
+            font-size: 1.1em;
+            max-width: 700px;
+            margin: 20px auto;
+        }
+
+        .usp-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 40px;
+            justify-content: center;
+        }
+
+        .usp-card {
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            padding: 20px;
+            width: calc(33% - 20px);
+            box-sizing: border-box;
+            transition: transform 0.3s ease;
+        }
+
+        .usp-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .usp-card h3 {
+            color: var(--primary-color);
+            margin-top: 0;
+        }
+
+        .cta-section {
+            background-color: var(--primary-color);
+            color: var(--light-text-color);
+            text-align: center;
+            padding: 60px 20px;
+            margin-top: 40px;
+        }
+
+        .cta-section h2 {
+            margin: 0 0 20px 0;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background-color: var(--secondary-color);
+            color: var(--primary-color);
+            font-weight: 700;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 1.1em;
+            transition: background-color 0.3s ease;
+        }
+
+        .cta-button:hover {
+            background-color: #e6a800;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9em;
+            color: #777;
+        }
+
+        @media (max-width: 768px) {
+            .usp-grid {
+                flex-direction: column;
+            }
+            .usp-card {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>ILM Level 7 Strategic Leadership & Management Diploma</h1>
+            <p>Elevate your career to a strategic level with a postgraduate-level qualification.</p>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="container">
+            <h2>Lead with Confidence in a Complex World</h2>
+            <p>Designed for mid-to-senior managers and aspiring leaders, this diploma provides you with the skills, knowledge, and confidence to drive strategic change, foster innovation, and lead high-performing teams.</p>
+        </div>
+    </section>
+
+    <section class="usp-section">
+        <div class="container">
+            <div class="usp-grid">
+                <div class="usp-card">
+                    <h3>Postgraduate-Level Qualification</h3>
+                    <p>Gain a globally recognized ILM Level 7 diploma, providing a clear pathway to a Master's degree and a significant competitive advantage.</p>
+                </div>
+                <div class="usp-card">
+                    <h3>AI-Integrated Learning</h3>
+                    <p>Experience a cutting-edge learning environment with AI-assisted content, tutor-reviewed materials, and tools designed for efficiency and comprehension.</p>
+                </div>
+                <div class="usp-card">
+                    <h3>Practical & Applied Focus</h3>
+                    <p>Our curriculum is built around real-world outputs, including business cases and strategic plans, allowing you to apply concepts directly to your organization.</p>
+                </div>
+                <div class="usp-card">
+                    <h3>Flexible Online Delivery</h3>
+                    <p>Fit your professional development around your busy schedule with our 100% online, self-paced learning model via Moodle.</p>
+                </div>
+                <div class="usp-card">
+                    <h3>Expert Tutor Support</h3>
+                    <p>Benefit from personalized, asynchronous feedback on your assignments from our team of qualified and experienced tutors.</p>
+                </div>
+                <div class="usp-card">
+                    <h3>Structured Learning Pathway</h3>
+                    <p>Progress confidently through a meticulously designed program with a clear five-session modular structure for each unit.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Take the Next Step in Your Career?</h2>
+            <p>Download the full program prospectus to learn more about the units, assessment, and how the ILM Level 7 Diploma can accelerate your leadership journey.</p>
+            <a href="#" class="cta-button">Download Prospectus</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; [Current Year] Cranbrook College. All rights reserved. | ILM Approved Centre</p>
+        </div>
+    </footer>
+
+</body>
+</html>
